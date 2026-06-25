@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=a855f7&center=true&vCenter=true&width=750&lines=I+use+Arch+btw...;I+use+Antigravity+btw.+Just+kidding,+it%27s+complete+bullshit.;NVIDIA+drivers+are+my+personal+hell.;Hopping+DEs+and+WMs+faster+than+my+mood+swings.;My+code+is+90%25+crashes+and+10%25+prayers.;Commit+message:+fixed+bug+(it+did+not).;I%27m+fucking+tired+of+inventing+new+lines+for+this+animation..." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=a855f7&center=true&vCenter=true&width=750&lines=I+use+Arch+btw...;I+use+ShefOS+btw.;Guys,+Pizza+or+Sushi+btw.;Systemd,+Noxbane+or+btw.;Claude+or+btw.;LZCS+CEO+btw.;I%27m+fucking+tired+of+inventing+new+lines+for+this+animation..." />
 </p>
 
 ---
